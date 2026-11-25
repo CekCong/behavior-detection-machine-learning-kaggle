@@ -10,7 +10,7 @@ The project classifies body-focused repetitive behaviors (BFRBs), such as hair p
 - **Private leaderboard score:** 0.857878
 - **Validation:** Five-fold stratified, subject-grouped cross-validation
 
-See [`Report.pdf`](Report.pdf) for the full methodology, exploratory analysis, ablation study, and discussion.
+See [`Report.pdf`](Behavior_Detection_Report.pdf) for the full methodology, exploratory analysis, ablation study, and discussion.
 
 ## Team
 
@@ -41,7 +41,7 @@ The competition metric is the mean of binary target/non-target F1 and nine-class
 | [`notebook-training.ipynb`](notebook-training.ipynb)         | Kaggle notebook that trains both five-fold model bundles.                                                 |
 | [`notebook-submission.ipynb`](notebook-submission.ipynb)     | Kaggle notebook that locates the trained bundles and creates `submission.parquet`.                        |
 | [`requirements.txt`](requirements.txt)                       | Python packages required for training, notebooks, and Parquet output.                                     |
-| [`Report.pdf`](Report.pdf)                                   | Project report with EDA, preprocessing, architecture, results, and references.                            |
+| [`Report.pdf`](Behavior_Detection_Report.pdf)                                   | Project report with EDA, preprocessing, architecture, results, and references.                            |
 
 ## Data
 
